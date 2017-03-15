@@ -16,6 +16,7 @@
 ## Järjestys
 
 - Ekana suunnitellaan käyttöliittymää (ninjamock ensin, sitten koodi) 
+- Linkki mockupiin [MockUp](https://ninjamock.com/s/83VLK)
 - Luokkakaaviot
 - 
 
